@@ -18,8 +18,9 @@ Note there are ready converted models on HF but it seems to be random as too whe
 `python -m python_coreml_stable_diffusion.torch2coreml --convert-unet --convert-text-encoder --convert-vae-decoder --convert-safety-checker --model-version stabilityai/stable-diffusion-2-1-base -o ../cormel_models`
 
 Note the model version is the HF name, it will download the pytorch model from HF and convert it. Models can be multiple GB is size
-so be prepared to download that much. If you've used HF models before they may be in a cache directory HF uses.
-The script does not over write exist models 
+so be prepared to download that much. 
+If you've used HF models before they may be in a cache directory HF uses, the script will pick it up from there instead.
+The script does not over write existing models 
 
 # How to I compile a model ?
 
