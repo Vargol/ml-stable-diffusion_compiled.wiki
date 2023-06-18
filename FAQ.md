@@ -38,6 +38,7 @@ This will save the models compiled model in the same directory as the mlpackage,
 Same command as before see the README for more details
 
 `python python_coreml_stable_diffusion/pipeline.py  --model-version stabilityai/stable-diffusion-2-1-base  -i ../test --prompt "a painting of wynona ryder in a futuristic setting done in the pointillism style"  -o ../output  --compute-unit ALL  --seed 2789`
+
 If there's pre-compiled model with the same name in the same directory as the mlpackage model it will use that in preference.
 
 
