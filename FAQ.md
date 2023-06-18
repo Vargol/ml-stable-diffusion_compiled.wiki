@@ -31,7 +31,7 @@ e.g.
 
 `./save_compile.txt /Users/xxx/apple_sd/Stable_Diffusion_version_stabilityai_stable-diffusion-2-1-base_text_encoder.mlpackage ALL`
 
-This will save the models compiled model. Repeat this for the vae, unit and safety checker models.  
+This will save the models compiled model in the same directory as the mlpackage, where is where the pipeline script expects to find it. Repeat this for the vae, unit and safety checker models.  
 
 # How do I run the pre-compiled model ?
 Same command as before see the README for more details
